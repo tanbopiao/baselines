@@ -161,3 +161,12 @@ To cite this repository in publications:
       howpublished = {\url{https://github.com/openai/baselines}},
     }
 
+---
+
+## 保存说明（tanbopiao 保存线收编）
+
+> 本仓库为 tanbopiao 保存线收编仓（2026-11-29 落位），用于架构研究与深读，文章发布于 huodouai.com 生态社区（agentcontent 频道）；不用于对外服务分发。
+
+- 上游：openai/baselines（未归档，实质停更，末次提交 2024-08）
+- 许可：MIT（归外，可按许可对外服务）
+- 保存定位：强化学习经典算法参考实现的保存样本：PPO/DQN 等算法基线与评测协议，对智能体评测体系的算法基线设计有参考价值
